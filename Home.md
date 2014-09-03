@@ -20,12 +20,12 @@
 
 Automated end-to-end tests frequently suffer from spurious intermittent failures, caused by
 brittleness in the tests, bugs in the tools being used, environment instability, and so
-on. Although ideally all these issues should be minimised, if not eliminated, but in practice it
+on. Although ideally all these issues should be eliminated, but in practice it
 is often difficult to do so completely. It can be very time-consuming to investigate test
-failures to distinguish any genuine defects.
+failures to distinguish genuine defects from the noise.
 
 **trt** attempts to mitigate the impact of intermittently failing tests by classifying tests into
-three statuses: Pass, Failure and Warning. Tests that have only failed once or twice, and only
+three statuses: _Pass_, _Failure_ and _Warning_. Tests that have only failed once or twice, and only
 over a short period of time, are classified as a Warning, whereas tests that have failed multiple
 times, over a longer period of time, are classified as Failures. Failures can then be
 investigated with confidence that they are real, repeatable issues.
