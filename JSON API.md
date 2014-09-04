@@ -57,9 +57,9 @@ Execution // the result of running a single test case
   "passed": Boolean,
   "summary": String (optional, // A one-line summary of the test execution
   "log": String (optional) , // A full log of the test execution
-  "executionTime": Integer (optional), // When the test ran (milliseconds since 1970)
+  "executionTime": Integer (optional), // When the test ran (milliseconds since 1970). Defaults to the batch executionTime.
   "duration": Integer (optional), // How long the test ran for (in milliseconds)
-  "configuration": String (optional) // If you run the same tests across multiple configurations (e.g. environments, web browsers, etc), you can distinguish them using this field
+  "configuration": String (optional) // If you run the same tests across multiple configurations (e.g. environments, web browsers, etc), you can distinguish them using this field. Defaults to "Default".
 }
 
 Batch // the results from a group of tests that have been run together (for example, as a job in Jenkins)
@@ -68,7 +68,7 @@ Batch // the results from a group of tests that have been run together (for exam
   "url": String (optional), // a URL associated with the run (for example, a build in Jenkins)
   "name": String (optional), // Batch name
   "log": String (optional), // A log associated with the entire batch of tests
-  "executionTime": Integer (optional), // When the batch ran (milliseconds since 1970)
+  "executionTime": Integer (optional), // When the batch ran (milliseconds since 1970). Defaults to the current time if not specified.
   "duration": Integer (optional) // How long the batch ran for (in milliseconds)
 }
 ```
