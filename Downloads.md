@@ -10,5 +10,5 @@
 
 Extract zip, and run `bin\trt.bat` (Windows) `bin/trt` (other). 
 
-Navigate to http://localhost:9000
+Navigate to [http://localhost:9000](http://localhost:9000)
 
