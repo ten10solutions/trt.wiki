@@ -21,6 +21,8 @@ There are two mechanisms for getting data into **trt**: importing results from a
 
 You can view the Jenkins settings via Settings -> Jenkins. You can specify multiple Jenkins jobs here, and **trt** will scan all the builds recorded and import any test results found. It will also periodically poll Jenkins for any new results.
 
+<a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-job-screenshot.png"><img width="480" title="Configurations screen" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-job-screenshot.thumb.png"/></a>
+
 The following fields are used to configure a job:
 
 * **Job URL**: the URL of a Jenkins job to import. For example, https://builds.apache.org/job/tapestry-trunk-freestyle/
