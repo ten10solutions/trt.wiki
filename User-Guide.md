@@ -12,3 +12,18 @@ all the tests that ran as part of a Jenkins build.
 A **configuration** is used to distinguish running the same set of tests over multiple variations
 of some property. For example, you might run a set of Selenium tests against Chrome, Firefox and
 IE; each browser would be a different configuration. Similarly, you might run your test suite across several releases of your application. Each test execution is associated with a single configuration, and executions across different configurations are kept distinct.
+
+## Importing Test Results
+
+There are two mechanisms for getting data into **trt**: importing results from a [Jenkins server](http://jenkins-ci.org/) or using the [[JSON API]].
+
+### Importing from Jenkins
+
+You can view the Jenkins settings via Settings -> Jenkins. You can specify multiple Jenkins jobs here, and **trt** will scan all the builds recorded and import any test results found. It will also periodically poll Jenkins for any new results.
+
+The following fields are used to configure a job:
+
+* **Job URL**: the URL of a Jenkins job to import. For example, https://builds.apache.org/job/tapestry-trunk-freestyle/
+* **Polling interval**: how long it should wait between checking Jenkins for new builds (specified in natural language, e.g. "5 minutes", "1 hour").
+* **Import console log**: include the console log when downloading a build. This can take longer and consume more space, so may not be required.
+* **Configuration**: which configuration the results should be associated with.
