@@ -29,8 +29,8 @@ on). Although ideally all these issues should be eliminated, in practice it is o
 do so completely. It can be very time-consuming to investigate test failures to identify any
 genuine regressions.
 
-**trt** attempts to mitigate the impact of intermittently failing tests by classifying tests into
-three statuses: _Passing_, _Failing_ and _Warning_. Tests that have only failed once or twice,
+**trt** attempts to mitigate the impact of intermittently failing tests by classifying tests into one of
+three statuses: _Healthy_, _Broken_ and _Warning_. Tests that have only failed once or twice,
 and only over a short period of time, are classified as a Warning, whereas tests that have failed
-multiple times, over a longer period of time, are classified as Failing. Failing tests can then
-be investigated with confidence that they are real, repeatable issues.
+multiple times, over a longer period of time, are classified as Broken. Broken tests can then
+be investigated with confidence that they are real, repeatable issues. This is a more nuanced classification than just "pass or fail" that allows less time to be spent distinguishing spurious test failures from genuine issues.
