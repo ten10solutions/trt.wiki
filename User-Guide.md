@@ -45,7 +45,7 @@ The **Dashboard screen** shows an overview of your tests across all your configu
 
 <a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-reruns.png"><img width="640" title="Jenkins reruns" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-reruns.thumb.png"/></a>
 
-1. Create a parameterised job on Jenkins. This should have a single parameter, which is the list of test names  to execute. **trt** knows how to generate a list of tests in the format expected by Maven (http://maven.apache.org/) and SST (http://testutils.org/sst/).
+1. Create a [parameterised job](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Build) on Jenkins. This should have a single parameter, which is the list of test names  to execute. **trt** knows how to generate a list of tests in the format expected by Maven (http://maven.apache.org/) and SST (http://testutils.org/sst/).
 2. In **trt**, go to Settings -> Jenkins, and switch to the Reruns tab.
 3. Enter the URL of your parameterised job in the "Rerun job URL" field.
 4. Optionally enter the job authentication token (found on Jenkins via Job -> Configure -> Build Triggers -> Trigger Builds Remotely -> Authentication Token).
