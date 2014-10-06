@@ -39,6 +39,3 @@ The **Dashboard screen** shows an overview of your tests across all your configu
 * Summary counts of Healthy, Warning and Broken tests
 * A chart showing the Healthy/Warning/Broken counts over the history of the project.
 
-## Tests Screen
-
-The tests are shown 
