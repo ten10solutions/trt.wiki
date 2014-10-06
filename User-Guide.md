@@ -26,6 +26,6 @@ You can view the Jenkins settings via Settings -> Jenkins. You can specify multi
 The following fields are used to configure a job:
 
 * **Job URL**: the URL of a Jenkins job to import. For example, https://builds.apache.org/job/tapestry-trunk-freestyle/
-* **Polling interval**: how long it should wait between checking Jenkins for new builds (specified in natural language, e.g. "5 minutes", "1 hour").
+* **Polling interval**: how long it should wait between checking Jenkins for new builds (you can use English natural language, e.g. "5 minutes", "1 hour").
 * **Import console log**: include the console log when downloading a build. This can take longer and consume more space, so may not be required.
-* **Configuration**: which configuration the results should be associated with.
+* **Configuration**: which configuration to associate with the results imported from this job.
