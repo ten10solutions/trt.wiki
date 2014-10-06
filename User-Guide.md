@@ -54,4 +54,4 @@ The **Dashboard screen** shows an overview of your tests across all your configu
 
 Now when you visit the tests screen, you should see the "Rerun Tests" button. If you check the tests you want to run, and click "Rerun", a build should be triggered on Jenkins.
 
-<a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Tests-rerun.png"><img width="640" title="Jenkins reruns" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Tests-rerun.png.thumb.png"/></a>
+<a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Tests-rerun.png"><img width="640" title="Rerun tests" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Tests-rerun.png"/></a>
