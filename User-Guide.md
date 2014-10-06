@@ -1,7 +1,6 @@
 ## Concepts
 
-A **test** is a test case. Each test has a _name_, and optionally a _group_ to which it belongs. For tests imported from JUnit, the name is the name of the test method, and the
-group is the name of the test class (including the package).
+A **test** is a test case. Each test has a **name**, and optionally a **group** to which it belongs. For tests imported from an xUnit unit testing framework (JUnit, TestNG, NUnit etc), the name is the name of the test method, and the group is the name of the test class (including the package).
 
 An **execution** is a run of a single test case, capturing whether it passed or failed, when it
 ran, how long it took, any log output, and so on.
@@ -45,8 +44,8 @@ The **Dashboard screen** shows an overview of your tests across all your configu
 
 <a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-reruns.png"><img width="640" title="Jenkins reruns" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-reruns.thumb.png"/></a>
 
-1. Create a [parameterised job](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Build) on Jenkins. This should have a single parameter, which is the list of test names  to execute. **trt** knows how to generate a list of tests in the format expected by Maven (http://maven.apache.org/) and SST (http://testutils.org/sst/).
-2. In **trt**, go to Settings -> Jenkins, and switch to the Reruns tab.
+1. Create a [parameterised job](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Build) on Jenkins. This should have a single parameter, which is the list of test names to execute. **trt** knows how to generate a list of tests in the format expected by Maven (http://maven.apache.org/) and SST (http://testutils.org/sst/).
+2. In **trt**, go to Settings -> Jenkins, and switch to the "Reruns" tab.
 3. Enter the URL of your parameterised job in the "Rerun job URL" field.
 4. Optionally enter the job authentication token (found on Jenkins via Job -> Configure -> Build Triggers -> Trigger Builds Remotely -> Authentication Token).
 5. Add a new Job Parameter. Set the name to be the parameter name from step #1. Set the value to be either $MAVEN_TEST if you're using Maven, or $SST_REGEXES for SST.
