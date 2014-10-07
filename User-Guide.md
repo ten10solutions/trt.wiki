@@ -31,6 +31,14 @@ The following fields are used to configure a job:
 * **Import console log**: include the console log when downloading a build. This can take longer and consume more space, so may not be required.
 * **Configuration**: which configuration to associate with the results imported from this job.
 
+### Jenkins Authentication
+If your Jenkins instance is secured, you will need to provide some credentials to allow **trt** to read the information it needs. To do this:
+
+1. Log into Jenkins, and click your user in the top right, then "Configure".
+2. Click "Show API Token...", and make a note of the "User ID" and "API token"
+3. In **trt**, navigate to Settings -> Jenkins, and select the "Auth" tab.
+4. Enter the values from Step #2, and click "Update".
+
 ## Dashboard Screen
 
 The **Dashboard screen** shows an overview of your tests across all your configurations. For each configuration, it shows:
