@@ -2,6 +2,9 @@
 viewing reports on the results, and diagnosing failures.
 
 ### Download
+
+Latest release: https://github.com/thetestpeople/trt/releases/tag/0.1.0
+
 [[Downloads]]
 
 ### Screenshots
