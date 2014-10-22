@@ -15,10 +15,10 @@ viewing reports on the results, and diagnosing failures.
 
 ### Features
 
-* Browse test results over time and view summary reports.
+* Import test results from Jenkins, Hudson or TeamCity, or submit them via a REST API.
+* Browse test results over time and view summary reports and charts.
 * Full text search over test logs.
 * Test failure analysis to minimise impact of intermittent failures.
-* Import test results from a Jenkins server, or submit them via a JSON API.
 * Trigger selected test re-execution on Jenkins.
 
 ### Test failure analysis
