@@ -16,18 +16,18 @@ Each test is analysed and given a **status**, classifying it into one of **Healt
 
 ## Importing Test Results
 
-There are two mechanisms for getting data into **trt**: importing results from a [Jenkins server](http://jenkins-ci.org/) or using the [[JSON API]].
+There are two mechanisms for getting test results into **trt**: importing from a continuous integration (CI) server (currently supports Jenkins, Hudson and TeamCity) or using the [[JSON API]].
 
-### Importing from Jenkins
+### Importing from a CI server
 
-You can view the Jenkins settings via Settings -> Jenkins. You can specify multiple Jenkins jobs here, and **trt** will scan all the builds recorded and import any test results found. It will also periodically poll Jenkins for any new results.
+You can configure imports from a CI server via "Settings -> CI Imports". Add links to jobs and **trt** will periodically scan all the builds recorded and import any test results found.
 
 <a href="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-job-screenshot.png"><img width="640" title="Configurations screen" src="https://raw.githubusercontent.com/wiki/thetestpeople/trt/images/Jenkins-job-screenshot.thumb.png"/></a>
 
 The following fields are used to configure a job:
 
-* **Job URL**: the URL of a Jenkins job to import. For example, https://builds.apache.org/job/tapestry-trunk-freestyle/
-* **Polling interval**: how long it should wait between checking Jenkins for new builds (you can use English natural language, e.g. "5 minutes", "1 hour").
+* **Job URL**: the URL of a job to import. For Jenkins/Hudson, this should be a link to the job/project page. For example, https://builds.apache.org/job/tapestry-trunk-freestyle/. For TeamCity, this should be a link to a configuration, for example: https://teamcity.jetbrains.com/viewType.html?buildTypeId=NetCommunityProjects_Femah_Commit.
+* **Polling interval**: how long it should wait between checking for new builds (you can use English natural language, e.g. "5 minutes", "1 hour").
 * **Import console log**: include the console log when downloading a build. This can take longer and consume more space, so may not be required.
 * **Configuration**: which configuration to associate with the results imported from this job.
 
@@ -36,8 +36,14 @@ If your Jenkins instance is secured, you will need to provide some credentials t
 
 1. Log into Jenkins, and click your user in the top right, then "Configure".
 2. Click "Show API Token...", and make a note of the "User ID" and "API token"
-3. In **trt**, navigate to Settings -> Jenkins, and select the "Auth" tab.
+3. In **trt**, navigate to Settings -> Jenkins.
 4. Enter the values from Step #2, and click "Update".
+
+### TeamCity Authentication
+By default, **trt** will attempt to use guest access to read build information. If this is not available, you will need to provide a TeamCity username and password.
+
+1. In **trt**, navigate to Settings -> TeamCity.
+2. Enter the username and password, and click "Update".
 
 ## Dashboard Screen
 
