@@ -5,7 +5,7 @@ Download: https://github.com/thetestpeople/trt/releases/tag/v0.1.0
 ###Ubuntu
 
 ```
-    dpkg --install trt_0.1.0-SNAPSHOT_all.deb
+    dpkg --install trt_0.1.0.deb
 ```
 
 ###Windows/Other
