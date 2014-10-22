@@ -1,3 +1,19 @@
+## Installation
+
+Download: https://github.com/thetestpeople/trt/releases/tag/v0.1.0
+
+###Ubuntu
+
+```
+    dpkg --install trt_0.1.0-SNAPSHOT_all.deb
+```
+
+###Windows/Other
+
+Extract zip, and run `bin\trt.bat` (Windows) `bin/trt` (other). 
+
+Navigate to [http://localhost:9000](http://localhost:9000)
+
 ## Backing DB
 
 By default, **trt** stores results using H2, a lightweight file-backed DB. This is a good choice for getting up and running quickly, or for projects with small numbers of test results. For larger projects, we recommend using [PostgreSQL](http://www.postgresql.org/).
