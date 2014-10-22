@@ -18,7 +18,7 @@ Each test is analysed and given a **status**, classifying it into one of **Healt
 
 There are two mechanisms for getting test results into **trt**: importing from a continuous integration (CI) server (currently supports Jenkins, Hudson and TeamCity) or using the [[JSON API]].
 
-### Importing from a CI server
+### Importing From a CI Server
 
 You can configure imports from a CI server via "Settings -> CI Imports". Add links to jobs and **trt** will periodically scan all the builds recorded and import any test results found.
 
