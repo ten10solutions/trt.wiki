@@ -8,6 +8,8 @@ Download: https://github.com/thetestpeople/trt/releases/tag/v0.1.0
     dpkg --install trt_0.1.0.deb
 ```
 
+Navigate to [http://localhost:9000](http://localhost:9000)
+
 ###Windows/Other
 
 Extract zip, and run `bin\trt.bat` (Windows) `bin/trt` (other). 
