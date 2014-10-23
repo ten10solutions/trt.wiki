@@ -3,7 +3,7 @@ viewing reports on the results, and diagnosing failures.
 
 ### Download and installation
 
-Latest release: https://github.com/thetestpeople/trt/releases/tag/0.1.0
+Latest release: https://github.com/thetestpeople/trt/releases/tag/v0.1.0
 
 [[Installation and Configuration]]
 
