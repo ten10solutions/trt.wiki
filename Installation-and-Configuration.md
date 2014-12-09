@@ -1,6 +1,6 @@
 ## Installation
 
-Download: https://github.com/thetestpeople/trt/releases/tag/v0.1.0
+Download: https://github.com/thetestpeople/trt/releases/tag/v0.8.0
 
 ###Ubuntu
 
