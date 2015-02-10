@@ -37,4 +37,5 @@ In `application.conf`, you can configure PostgreSQL as follows:
 
 On Ubuntu, if you need to alter the memory allocation, you can set JVM flags in:
 
-   /etc/default/trt
+    /etc/default/trt
+
