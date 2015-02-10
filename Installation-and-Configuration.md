@@ -18,7 +18,7 @@ Navigate to [http://localhost:9000](http://localhost:9000)
 
 ## Configuration
 
-## Location of configuration file
+## Location of config file
 
 Ubuntu: `/etc/trt/application.conf`
 
