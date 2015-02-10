@@ -5,7 +5,7 @@ Download: https://github.com/thetestpeople/trt/releases/tag/v0.8.0
 ###Ubuntu
 
 ```
-    dpkg --install trt_0.1.0.deb
+    dpkg --install trt_0.8.0.deb
 ```
 
 Navigate to [http://localhost:9000](http://localhost:9000)
@@ -16,7 +16,13 @@ Extract zip, and run `bin\trt.bat` (Windows) `bin/trt` (other).
 
 Navigate to [http://localhost:9000](http://localhost:9000)
 
-## Backing DB
+## Configuration
+
+## Location of configuration file
+
+Ubuntu: `/etc/trt/application.conf`
+
+### Backing DB
 
 By default, **trt** stores results using H2, a lightweight file-backed DB. This is a good choice for getting up and running quickly, or for projects with small numbers of test results. For larger projects, we recommend using [PostgreSQL](http://www.postgresql.org/).
 
@@ -26,3 +32,9 @@ In `application.conf`, you can configure PostgreSQL as follows:
     db.default.url="jdbc:postgresql://localhost/dbname"
     db.default.user=username
     db.default.password=password
+
+## JVM options
+
+On Ubuntu, if you need to alter the memory allocation, you can set JVM flags in:
+
+   /etc/default/trt
