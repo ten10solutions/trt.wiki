@@ -16,6 +16,11 @@ Extract zip, and run `bin\trt.bat` (Windows) `bin/trt` (other).
 
 Navigate to [http://localhost:9000](http://localhost:9000)
 
+To run with a different `application.conf` file:
+
+    SET JAVA_OPTS=C:\path\to\application.conf
+    trt.bat
+
 ## Configuration
 
 ## Location of config file
