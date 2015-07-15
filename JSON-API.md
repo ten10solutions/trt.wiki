@@ -1,5 +1,12 @@
 Results can be uploaded to **trt** via a JSON HTTP API.
 
+## GET /api/tests
+
+Fetch a list of tests stored in TRT. Parameters:
+
+* **configuration**: if not specified, will choose a default configuration. For example: `/api/tests?configuration=trunk`
+* **status**: if specified, just return tests in the given status (Healthy, Warning or Broken). For example: `/api/tests?status=Broken`
+
 ## POST /api/batches
 
 For example:
