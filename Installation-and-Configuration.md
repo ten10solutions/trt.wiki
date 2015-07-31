@@ -21,7 +21,7 @@ To run with a different `application.conf` file:
     SET JAVA_OPTS=-Dconfig.file=C:\path\to\application.conf
     bin/trt.bat
 
-[Advanced Windows configuration]
+[[Advanced Windows configuration example]]
 
 ## Configuration
 
