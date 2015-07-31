@@ -18,7 +18,7 @@ Navigate to [http://localhost:9000](http://localhost:9000)
 
 To run with a different `application.conf` file:
 
-    SET JAVA_OPTS=C:\path\to\application.conf
+    SET JAVA_OPTS=-Dconfig.file=C:\path\to\application.conf
     trt.bat
 
 ## Configuration
